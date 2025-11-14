@@ -1,0 +1,120 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin User",
+      "email": "admin@example.com",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "name": "John Doe",
+      "email": "user@example.com",
+      "password": "user123",
+      "role": "user"
+    }
+  ],
+  "appointments": [
+    {
+      "id": 1,
+      "fullName": "Ahmed Benali",
+      "email": "ahmed@example.com",
+      "phone": "0612345678",
+      "service": "consultation",
+      "date": "2025-11-15",
+      "time": "10:00",
+      "note": "First consultation",
+      "status": "confirmed",
+      "start": "2025-11-15T10:00:00",
+      "end": "2025-11-15T11:00:00",
+      "title": "Ahmed Benali - Consultation Médicale",
+      "userId": 1,
+      "createdAt": "2025-11-14T08:00:00"
+    },
+    {
+      "id": 2,
+      "fullName": "Fatima Zahra",
+      "email": "fatima@example.com",
+      "phone": "0623456789",
+      "service": "dentistry",
+      "date": "2025-11-15",
+      "time": "14:00",
+      "note": "Cleaning appointment",
+      "status": "pending",
+      "start": "2025-11-15T14:00:00",
+      "end": "2025-11-15T14:30:00",
+      "title": "Fatima Zahra - Soins Dentaires",
+      "userId": 1,
+      "createdAt": "2025-11-13T10:00:00"
+    },
+    {
+      "id": 3,
+      "fullName": "Mohammed El Idrissi",
+      "email": "mohammed@example.com",
+      "phone": "0634567890",
+      "service": "physiotherapy",
+      "date": "2025-11-16",
+      "time": "09:00",
+      "note": "Back pain therapy",
+      "status": "confirmed",
+      "start": "2025-11-16T09:00:00",
+      "end": "2025-11-16T10:00:00",
+      "title": "Mohammed El Idrissi - Physiothérapie",
+      "userId": 1,
+      "createdAt": "2025-11-12T15:00:00"
+    }
+  ],
+  "services": [
+    {
+      "id": 1,
+      "name": "Consultation Médicale",
+      "slug": "consultation",
+      "price": 300,
+      "duration": 60,
+      "description": "Consultation médicale générale",
+      "active": true,
+      "color": "#3b82f6"
+    },
+    {
+      "id": 2,
+      "name": "Soins Dentaires",
+      "slug": "dentistry",
+      "price": 500,
+      "duration": 30,
+      "description": "Nettoyage et soins dentaires",
+      "active": true,
+      "color": "#10b981"
+    },
+    {
+      "id": 3,
+      "name": "Physiothérapie",
+      "slug": "physiotherapy",
+      "price": 400,
+      "duration": 60,
+      "description": "Séances de physiothérapie",
+      "active": true,
+      "color": "#f59e0b"
+    },
+    {
+      "id": 4,
+      "name": "Radiologie",
+      "slug": "radiology",
+      "price": 600,
+      "duration": 45,
+      "description": "Examens radiologiques",
+      "active": true,
+      "color": "#8b5cf6"
+    },
+    {
+      "id": 5,
+      "name": "Analyse de Sang",
+      "slug": "blood-test",
+      "price": 250,
+      "duration": 15,
+      "description": "Prélèvement et analyse sanguine",
+      "active": true,
+      "color": "#ef4444"
+    }
+  ]
+}
